@@ -1,0 +1,129 @@
+═══════════════════════════════════════════════════════════════
+  ⚡ QUICK EDIT GUIDE - EDIT CEPAT 5 MENIT! ⚡
+═══════════════════════════════════════════════════════════════
+
+Buka hicloww.html dengan Notepad, tekan Ctrl+F, cari & ganti:
+
+═══════════════════════════════════════════════════════════════
+1️⃣ NOMOR WHATSAPP (WAJIB!)
+═══════════════════════════════════════════════════════════════
+Cari: 6281234567890
+Ganti: [nomor WA kamu dengan format 62xxx]
+
+═══════════════════════════════════════════════════════════════
+2️⃣ TIMELINE (Edit 4 moment ini)
+═══════════════════════════════════════════════════════════════
+
+Cari: [Tanggal Pertama Ketemu]
+Ganti: Misal: 15 Januari 2024
+
+Cari: Di saat itu, aku tidak tahu bahwa pertemuan ini
+Ganti: [Cerita real pertama kali ketemu]
+
+---
+
+Cari: [Tanggal Momen Spesial]
+Ganti: Tanggal moment spesial kalian
+
+Cari: [Cerita momen spesial kalian
+Ganti: Cerita lengkap moment tersebut
+
+---
+
+Cari: [Tanggal Lainnya]
+Ganti: Tanggal kenangan lain
+
+Cari: [Tambahkan cerita kenangan manis
+Ganti: Cerita kenangan manis kalian
+
+═══════════════════════════════════════════════════════════════
+3️⃣ WISH LIST (Edit 7 wishes)
+═══════════════════════════════════════════════════════════════
+
+Cari: Nonton sunset/sunrise bareng di tempat yang indah
+Ganti: [Wish pertama kamu]
+
+Cari: Jalan-jalan ke tempat yang belum pernah kita kunjungi
+Ganti: [Wish kedua kamu]
+
+Cari: Masak bareng dan makan sambil ngobrol
+Ganti: [Wish ketiga kamu]
+
+... dan seterusnya untuk 7 wishes
+
+Atau cari: [Tambahkan wish kamu sendiri di sini]
+Ganti dengan wish real kamu
+
+═══════════════════════════════════════════════════════════════
+4️⃣ 50 REASONS (PALING PENTING!)
+═══════════════════════════════════════════════════════════════
+
+Cari bagian ini dalam JavaScript (sekitar baris 825):
+
+  const reasons = [
+    "Senyummu yang selalu bikin hari lebih cerah ☀️",
+    "Cara kamu mendengarkan dengan sepenuh hati 👂",
+    ... (50 alasan)
+  ];
+
+EDIT SEMUA 50 ALASAN dengan alasan personal kamu!
+
+Template format:
+"[Hal spesifik tentang dia] [emoji opsional]",
+
+Contoh personal:
+"Cara kamu selalu ingat minuman favorit aku ☕",
+"Saat kamu kirim meme pagi-pagi buat aku ketawa 😂",
+"Kamu ngga pernah maksa aku cerita kalau aku belum siap 🤗",
+
+═══════════════════════════════════════════════════════════════
+5️⃣ MESSAGE IN BOTTLE (OPSIONAL)
+═══════════════════════════════════════════════════════════════
+
+Cari bagian ini (sekitar baris 750):
+
+  const bottleMessages = [
+    "Senyummu adalah alasan terbaik...",
+    ... (12 pesan)
+  ];
+
+Kamu bisa edit atau tambah pesan-pesan sweet!
+
+═══════════════════════════════════════════════════════════════
+  ✅ CHECKLIST SEBELUM KIRIM:
+═══════════════════════════════════════════════════════════════
+
+□ Nomor WA sudah diganti
+□ Timeline diisi minimal 3-4 moment real
+□ Wish list diisi dengan wishes yang meaningful
+□ 50 REASONS DIISI SEMUA dengan versi personal!
+□ Test buka di browser, pastikan semua berjalan smooth
+□ File MP3 dan HTML dalam 1 folder yang sama
+
+═══════════════════════════════════════════════════════════════
+  💡 PRO TIPS:
+═══════════════════════════════════════════════════════════════
+
+✨ Untuk 50 Reasons:
+   - Campur antara hal fisik, personality, dan actions
+   - Gunakan contoh spesifik (bukan cuma "kamu baik")
+   - Tambahkan emoji untuk visual appeal
+   - Jujur dari hati, jangan copas!
+
+⏳ Untuk Timeline:
+   - Minimal 4 milestone
+   - Include tanggal real jika ingat
+   - Cerita yang detail > cerita yang general
+   - Ending timeline selalu hopeful
+
+💫 Untuk Wish List:
+   - Mix antara yang realistis dan dreamy
+   - Specific > general ("Nonton di bioskop CGV" > "Nonton film")
+   - Include aktivitas yang kalian berdua suka
+
+═══════════════════════════════════════════════════════════════
+
+INGAT: Yang paling touching adalah EFFORT dan KETULUSAN!
+Edit dengan sepenuh hati, dia akan merasakannya! 💝
+
+═══════════════════════════════════════════════════════════════
